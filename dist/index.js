@@ -1,0 +1,33 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const bai1_1 = require("./bai1");
+const bai2_1 = require("./bai2");
+const bai3_1 = require("./bai3");
+const bai4_1 = require("./bai4");
+const bai5_1 = require("./bai5");
+const bai6_1 = require("./bai6");
+function hello(name) {
+  return `Hello, ${name}!`;
+}
+console.log("Bai1");
+var person = new bai1_1.Person("Le Thuy Thanh Thanh", 23);
+console.log(person);
+console.log("Bai2");
+var student = new bai2_1.Student("Le Thuy Thanh Thanh", 23, "A");
+console.log(student);
+console.log("Bai3");
+var car = new bai3_1.Car("Honda", "wave", 2023);
+console.log(car);
+console.log("Bai4");
+var rec = new bai4_1.Rectangle(10, 5);
+console.log("Area: " + rec.getArea());
+console.log("Perimeter: " + rec.getPerimeter());
+console.log("Bai 5");
+var account = new bai5_1.BankAccount(100);
+account.deposit(20);
+account.withdraw(50);
+account.withdraw(150);
+console.log("Balance: " + account.getBalance());
+console.log("Bai 6");
+var book = new bai6_1.Book("Hoang tu be", "Saint-Exupery", 1943);
+console.log(book);
